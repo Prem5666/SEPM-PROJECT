@@ -1,0 +1,8 @@
+{
+  "name": "EduPredict - College Prediction & Study Materials Management System",
+  "description": "Predict suitable colleges based on competitive exam ranks (KCET, NEET, JEE, COMEDK) and access secure, watermarked educational study materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
